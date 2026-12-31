@@ -123,7 +123,42 @@ Install the required Python libraries:
 This project is developed for academic and research
 purposes only. It is not a veterinary diagnostic tool.
 
+## Live Application
+
+The Lumpy Skin Disease Prediction System has been
+successfully deployed on Streamlit Community Cloud.
+
+Live Dashboard:
+https://lumpy-skin-disease-prediction.streamlit.app
+
+## GitHub Repository
+
+https://github.com/buddaraju399-byte/lumpy-skin-disease-prediction
+
+## Deployment Environment
+
+- Local Python Version: 3.15.3
+- Cloud Python Version: 3.14
+- Hosting Platform: Streamlit Community Cloud
+- Version Control: Git and GitHub
+- Application Entry Point: dashboard/app.py
+
+## Final Testing Results
+
+- Local application testing: Passed
+- Cloud deployment: Successful
+- All six dashboard pages: Passed
+- Single disease prediction: Passed
+- Batch CSV prediction: Passed
+- CSV and PNG downloads: Passed
+- Mobile responsiveness: Passed
+- Online application testing: Passed
+
 ## Project Status
 
-Local development and testing completed.
-Cloud deployment in progress.
+Completed and successfully deployed.
+
+All development, data preprocessing, exploratory data
+analysis, machine learning, model optimization,
+dashboard development and application testing
+have been completed successfully.
