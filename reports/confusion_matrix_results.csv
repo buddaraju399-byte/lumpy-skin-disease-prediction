@@ -1,0 +1,7 @@
+Model,True Negative,False Positive,False Negative,True Positive,Specificity (%)
+Logistic Regression,3795,559,46,346,87.16
+Decision Tree,4185,169,37,355,96.12
+Random Forest,4229,125,40,352,97.13
+K-Nearest Neighbors,4223,131,63,329,96.99
+Support Vector Machine,3922,432,23,369,90.08
+Gradient Boosting,4103,251,27,365,94.24

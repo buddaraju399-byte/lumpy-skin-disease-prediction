@@ -1,0 +1,62 @@
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+[data-testid="stSidebar"] {
+    background: #E8F5E9;
+}
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #DCE7DF;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+[data-testid="stMetricValue"] {
+    color: #15803D;
+    font-weight: 700;
+}
+
+.stButton > button {
+    background: #15803D;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 22px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background: #166534;
+    color: white;
+}
+
+h1, h2, h3 {
+    color: #14532D;
+}
+
+.dashboard-header {
+    background: linear-gradient(
+        120deg,
+        #14532D,
+        #16A34A
+    );
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.dashboard-header p {
+    color: #DCFCE7;
+    font-size: 16px;
+}

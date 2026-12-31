@@ -1,0 +1,7 @@
+Finding_ID,Finding
+F01,Cleaned dataset contains 23726 records.
+F02,Disease-positive records represent 8.27 percent.
+F03,Disease-negative records represent 91.73 percent.
+F04,Class imbalance ratio is approximately 11.09 to 1.
+F05,Three reporting columns were removed to prevent target leakage.
+F06,Duplicate removal reduced disease-positive records from 3039 to 1962.

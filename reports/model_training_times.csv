@@ -1,0 +1,7 @@
+Model,Training_Time_Seconds
+Logistic Regression,0.14
+Decision Tree,0.22
+Random Forest,0.93
+K-Nearest Neighbors,0.03
+Support Vector Machine,29.59
+Gradient Boosting,7.03
